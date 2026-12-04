@@ -1,0 +1,1 @@
+Este proyecto desarrolla una solución en Python para gestionar el menú de un restaurante, aplicando automáticamente promociones según criterios específicos de categoría y precio. Forma parte de la Fase 5 - Evaluación Final POA del curso Fundamentos de Programación (Código: 213022) de la Universidad Nacional Abierta y a Distancia (UNAD).
